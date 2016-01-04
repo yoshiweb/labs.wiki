@@ -1,11 +1,11 @@
-# シーン設定
+## Scene
+http://threejs.org/docs/#Reference/Scenes/Scene
 
 ```js
 var scene = new THREE.Scene();
 ```
-http://threejs.org/docs/#Reference/Scenes/Scene
-http://threejs.org/docs/#Manual/Introduction/Creating_a_scene
 
 
+## その他
 http://threejs.org/docs/#Reference/Scenes/Fog
 http://threejs.org/docs/#Reference/Scenes/FogExp2
