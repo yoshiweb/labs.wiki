@@ -37,7 +37,7 @@ MeshBasicMaterial( parameters )
 
 ## MeshLambertMaterial
 http://threejs.org/docs/#Reference/Materials/MeshLambertMaterial  
-陰影のあるポリゴンを描画
+陰影のあるポリゴンを描画（非光沢）
 
 ```js
 var geometry = new THREE.BoxGeometry( 1, 1, 1 );
@@ -67,6 +67,10 @@ MeshLambertMaterial(parameters)
 * morphTargets — Define whether the material uses morphTargets. Default is false.
 
 
+
+## MeshPhongMaterial
+http://threejs.org/docs/#Reference/Materials/MeshPhongMaterial
+陰影のあるポリゴンを描画
 
 
 
