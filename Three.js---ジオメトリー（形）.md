@@ -3,11 +3,33 @@
 * 平面
 http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry
 
+```
+var geometry = new THREE.PlaneGeometry( 5, 20, 32 );
+var material = new THREE.MeshBasicMaterial( {color: 0xffff00, side: THREE.DoubleSide} );
+var plane = new THREE.Mesh( geometry, material );
+scene.add( plane );
+```
+
+
 * 立方体
 http://threejs.org/docs/#Reference/Extras.Geometries/BoxGeometry
+```
+var geometry = new THREE.BoxGeometry( 1, 1, 1 );
+var material = new THREE.MeshBasicMaterial( {color: 0x00ff00} );
+var cube = new THREE.Mesh( geometry, material );
+scene.add( cube );
+```
+
 
 * 球体
 http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry
+```
+var geometry = new THREE.SphereGeometry( 5, 32, 32 );
+var material = new THREE.MeshBasicMaterial( {color: 0xffff00} );
+var sphere = new THREE.Mesh( geometry, material );
+scene.add( sphere );
+```
+
 
 * 円
 http://threejs.org/docs/#Reference/Extras.Geometries/CircleGeometry
@@ -20,7 +42,6 @@ http://threejs.org/docs/#Reference/Extras.Geometries/TextGeometry
 
 * ドーナツ
 http://threejs.org/docs/#Reference/Extras.Geometries/TorusGeometry
-
 
 
 
