@@ -1,9 +1,11 @@
 ## MeshBasicMaterial
 http://threejs.org/docs/#Reference/Materials/MeshBasicMaterial
+フラットなポリゴンをレンダリングします。
+ワイヤーフレームとしてメッシュを描画するには、単に真の「ワイヤーフレーム」プロパティを設定します。
 
 ```js
 var geometry = new THREE.BoxGeometry( 1, 1, 1 );
-var material = new THREE.MeshBasicMaterial( { color: 0x00ff00 } );
+var material = new THREE.MeshBasicMaterial( { color: 0x00ff00, wireframe:true } );
 var cube = new THREE.Mesh( geometry, material );
 scene.add( cube );
 ```
