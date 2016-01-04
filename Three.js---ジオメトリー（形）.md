@@ -1,6 +1,6 @@
 ## 主なジオメトリー
 
-* 平面
+### 平面
 http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry
 
 ```
@@ -11,7 +11,7 @@ scene.add( plane );
 ```
 
 
-* 立方体
+### 立方体
 http://threejs.org/docs/#Reference/Extras.Geometries/BoxGeometry
 ```
 var geometry = new THREE.BoxGeometry( 1, 1, 1 );
@@ -21,7 +21,7 @@ scene.add( cube );
 ```
 
 
-* 球体
+### 球体
 http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry
 ```
 var geometry = new THREE.SphereGeometry( 5, 32, 32 );
@@ -30,17 +30,16 @@ var sphere = new THREE.Mesh( geometry, material );
 scene.add( sphere );
 ```
 
-
-* 円
-http://threejs.org/docs/#Reference/Extras.Geometries/CircleGeometry
-
-* 円柱
-http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry
-
-* テキスト
+### テキスト
 http://threejs.org/docs/#Reference/Extras.Geometries/TextGeometry
 
-* ドーナツ
+### 円
+http://threejs.org/docs/#Reference/Extras.Geometries/CircleGeometry
+
+### 円柱
+http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry
+
+### ドーナツ
 http://threejs.org/docs/#Reference/Extras.Geometries/TorusGeometry
 
 
