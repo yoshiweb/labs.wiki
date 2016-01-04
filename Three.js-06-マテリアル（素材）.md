@@ -9,6 +9,7 @@ var material = new THREE.MeshBasicMaterial( { color: 0x00ff00, wireframe:true } 
 var cube = new THREE.Mesh( geometry, material );
 scene.add( cube );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/06-1.html
 
 ```js
 MeshBasicMaterial( parameters )
@@ -42,6 +43,8 @@ var material = new THREE.MeshLambertMaterial( { color: 0x00ff00 } );
 var cube = new THREE.Mesh( geometry, material );
 scene.add( cube );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/06-2.html
+http://yoshiweb.github.io/labs/labs/webgl/threejs/06-2-2.html
 
 ```js
 MeshLambertMaterial(parameters)
