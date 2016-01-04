@@ -11,8 +11,6 @@ renderer.setClearColor( new THREE.Color(0xffffff) );/背景色
 WebGLRenderer( parameters )
 ```
 
-parameters is an optional object with properties defining the renderer's behaviour. The constructor also accepts no parameters at all. In all cases, it will assume sane defaults when parameters are missing.
-
 * canvas — A Canvas where the renderer draws its output.
 * context — The RenderingContext context to use.
 * precision — Shader precision. Can be "highp", "mediump" or "lowp". Defaults to "highp" if supported by the device.
