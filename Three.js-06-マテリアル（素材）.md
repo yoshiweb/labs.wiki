@@ -10,6 +10,8 @@ var cube = new THREE.Mesh( geometry, material );
 scene.add( cube );
 ```
 http://yoshiweb.github.io/labs/labs/webgl/threejs/06-1.html
+http://yoshiweb.github.io/labs/labs/webgl/threejs/06-1-2.html
+
 
 ```js
 MeshBasicMaterial( parameters )
