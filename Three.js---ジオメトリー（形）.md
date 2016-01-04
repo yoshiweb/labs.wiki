@@ -8,7 +8,7 @@ var plane = new THREE.Mesh( geometry, material );
 scene.add( plane );
 ```
 
-```
+```js
 PlaneGeometry(width, height, widthSegments, heightSegments)
 ```
 * width — Width along the X axis.
@@ -19,14 +19,15 @@ PlaneGeometry(width, height, widthSegments, heightSegments)
 
 ## 立方体
 http://threejs.org/docs/#Reference/Extras.Geometries/BoxGeometry
-```
+
+```js
 var geometry = new THREE.BoxGeometry( 1, 1, 1 );
 var material = new THREE.MeshBasicMaterial( {color: 0x00ff00} );
 var cube = new THREE.Mesh( geometry, material );
 scene.add( cube );
 ```
 
-```
+```js
 BoxGeometry(width, height, depth, widthSegments, heightSegments, depthSegments)
 ```
 * width — Width of the sides on the X axis.
@@ -40,14 +41,15 @@ BoxGeometry(width, height, depth, widthSegments, heightSegments, depthSegments)
 
 ## 球体
 http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry
-```
+
+```js
 var geometry = new THREE.SphereGeometry( 5, 32, 32 );
 var material = new THREE.MeshBasicMaterial( {color: 0xffff00} );
 var sphere = new THREE.Mesh( geometry, material );
 scene.add( sphere );
 ```
 
-```
+```js
 SphereGeometry(radius, widthSegments, heightSegments, phiStart, phiLength, thetaStart, thetaLength)
 ```
 * radius — sphere radius. Default is 50.
