@@ -26,3 +26,24 @@ WebGLRenderer( parameters )
 
 ## CanvasRenderer
 http://threejs.org/docs/#Reference/Renderers/CanvasRenderer
+
+WebGLに対応してないとき、Canvasで描画
+```js
+function webglAvailable() {
+    try {
+        var canvas = document.createElement( 'canvas' );
+        return !!( window.WebGLRenderingContext && (
+            canvas.getContext( 'webgl' ) ||
+            canvas.getContext( 'experimental-webgl' ) )
+        );
+    } catch ( e ) {
+        return false;
+    }
+}
+
+if ( webglAvailable() ) {
+    renderer = new THREE.WebGLRenderer();
+} else {
+    renderer = new THREE.CanvasRenderer();
+}
+```
