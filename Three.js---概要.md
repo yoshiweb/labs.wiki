@@ -3,7 +3,7 @@
 
 http://threejs.org/docs/#Manual/Introduction/Creating_a_scene
 
-```
+```html
 <html>
 	<head>
 		<title>My first Three.js app</title>
