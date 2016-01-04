@@ -6,3 +6,21 @@ XYZ軸を表示する
 var axisHelper = new THREE.AxisHelper( 5 );
 scene.add( axisHelper );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/10-1.html
+
+## OrbitControls
+https://raw.githubusercontent.com/mrdoob/three.js/master/examples/js/controls/OrbitControls.js
+
+- OrbitControls.js をHTMLに読み込み
+- カメラオブジェクトを引数に渡し、コントロールオブジェクトを生成
+- レンダリング時にアップデートを実行
+
+```js
+var controls = new THREE.OrbitControls(camera);
+```
+
+```js
+controls.update();
+```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/10-2.html
+
