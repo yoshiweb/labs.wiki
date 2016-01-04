@@ -1,5 +1,3 @@
-# カメラ設定
-
 ## PerspectiveCamera
 
 http://threejs.org/docs/#Reference/Cameras/PerspectiveCamera
