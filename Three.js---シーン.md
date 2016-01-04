@@ -1,6 +1,6 @@
 # シーン設定
 
-```
+```js
 var scene = new THREE.Scene();
 ```
 http://threejs.org/docs/#Reference/Scenes/Scene
