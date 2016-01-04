@@ -6,6 +6,8 @@ var renderer = new THREE.WebGLRenderer({ antialias:true });// レンダラの初
 renderer.setSize(1000, 1000);// renderer.setSize(width, height);
 renderer.setClearColor( new THREE.Color(0xffffff) );/背景色
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/04.html
+
 
 ```js
 WebGLRenderer( parameters )
