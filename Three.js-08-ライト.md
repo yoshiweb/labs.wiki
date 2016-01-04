@@ -39,6 +39,8 @@ spotLight.shadowCameraFov = 30;
 
 scene.add( spotLight );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/08-3.html
+
 
 ## その他
 http://threejs.org/docs/#Reference/Lights/HemisphereLight
