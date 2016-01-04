@@ -8,8 +8,9 @@ var plane = new THREE.Mesh( geometry, material );
 scene.add( plane );
 ```
 
-### PlaneGeometry(width, height, widthSegments, heightSegments)
-
+```
+PlaneGeometry(width, height, widthSegments, heightSegments)
+```
 * width — Width along the X axis.
 * height — Height along the Y axis.
 * widthSegments — Optional. Default is 1. 
@@ -25,8 +26,9 @@ var cube = new THREE.Mesh( geometry, material );
 scene.add( cube );
 ```
 
-### BoxGeometry(width, height, depth, widthSegments, heightSegments, depthSegments)
-
+```
+BoxGeometry(width, height, depth, widthSegments, heightSegments, depthSegments)
+```
 * width — Width of the sides on the X axis.
 * height — Height of the sides on the Y axis.
 * depth — Depth of the sides on the Z axis.
@@ -45,8 +47,9 @@ var sphere = new THREE.Mesh( geometry, material );
 scene.add( sphere );
 ```
 
-### SphereGeometry(radius, widthSegments, heightSegments, phiStart, phiLength, thetaStart, thetaLength)
-
+```
+SphereGeometry(radius, widthSegments, heightSegments, phiStart, phiLength, thetaStart, thetaLength)
+```
 * radius — sphere radius. Default is 50.
 * widthSegments — number of horizontal segments. Minimum value is 3, and the default is 8.
 * heightSegments — number of vertical segments. Minimum value is 2, and the default is 6.
