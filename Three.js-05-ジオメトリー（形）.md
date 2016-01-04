@@ -7,6 +7,7 @@ var material = new THREE.MeshBasicMaterial( {color: 0xffff00, side: THREE.Double
 var plane = new THREE.Mesh( geometry, material );
 scene.add( plane );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/05-1.html
 
 ```js
 PlaneGeometry(width, height, widthSegments, heightSegments)
@@ -26,6 +27,7 @@ var material = new THREE.MeshBasicMaterial( {color: 0x00ff00} );
 var cube = new THREE.Mesh( geometry, material );
 scene.add( cube );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/05-2.html
 
 ```js
 BoxGeometry(width, height, depth, widthSegments, heightSegments, depthSegments)
@@ -48,6 +50,7 @@ var material = new THREE.MeshBasicMaterial( {color: 0xffff00} );
 var sphere = new THREE.Mesh( geometry, material );
 scene.add( sphere );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/05-3.html
 
 ```js
 SphereGeometry(radius, widthSegments, heightSegments, phiStart, phiLength, thetaStart, thetaLength)
