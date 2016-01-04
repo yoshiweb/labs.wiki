@@ -1,7 +1,7 @@
 ## MeshBasicMaterial
-http://threejs.org/docs/#Reference/Materials/MeshBasicMaterial
-フラットなポリゴンをレンダリングします。
-ワイヤーフレームとしてメッシュを描画するには、単に真の「ワイヤーフレーム」プロパティを設定します。
+http://threejs.org/docs/#Reference/Materials/MeshBasicMaterial  
+フラットなポリゴンをレンダリングします。  
+ワイヤーフレームとしてメッシュを描画するには、単に真の「ワイヤーフレーム」プロパティを設定します。  
 
 ```js
 var geometry = new THREE.BoxGeometry( 1, 1, 1 );
