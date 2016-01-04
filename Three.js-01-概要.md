@@ -54,5 +54,5 @@ canvas { width: 100%; height: 100% }
 </body>
 </html>
 ```
-http://yoshiweb.github.io/labs/labs/webgl/threejs/index.html
+http://yoshiweb.github.io/labs/labs/webgl/threejs/01.html
 
