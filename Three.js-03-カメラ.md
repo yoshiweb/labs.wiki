@@ -1,10 +1,9 @@
 ## PerspectiveCamera
-
 http://threejs.org/docs/#Reference/Cameras/PerspectiveCamera
+透視投影 — 通常生活における物の見え方と同じ
 
 ```
 var camera = new THREE.PerspectiveCamera( 45, width / height, 1, 1000 );
-scene.add( camera );
 ```
 * fov — 画角 Camera frustum vertical field of view.
 * aspect — アスペクト比 Camera frustum aspect ratio.
@@ -14,13 +13,18 @@ scene.add( camera );
 
 ```
 var camera = new THREE.PerspectiveCamera( 45, width / height, 1, 1000 );
-camera.position = new THREE.Vector3(0, 0, 8); //カメラの位置
+camera.position.set(2, 3, 5); //カメラの位置
 camera.lookAt(new THREE.Vector3(0, 0, 0));// カメラを向ける方向
-scene.add( camera );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/03-2.html
+http://yoshiweb.github.io/labs/labs/webgl/threejs/03-3.html
+
+
+## OrthographicCamera
+http://threejs.org/docs/#Reference/Cameras/OrthographicCamera
+正投影 — 物体の見た目の大きさが視点からの距離によらず、変わらない。（どこから見ても物体のサイズは同じ）
 
 
 ## その他のカメラ
 http://threejs.org/docs/#Reference/Cameras/Camera
 http://threejs.org/docs/#Reference/Cameras/CubeCamera
-http://threejs.org/docs/#Reference/Cameras/OrthographicCamera
