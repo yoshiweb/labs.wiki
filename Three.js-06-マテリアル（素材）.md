@@ -30,20 +30,51 @@ MeshBasicMaterial( parameters )
 * morphTargets — Define whether the material uses morphTargets. Default is false.
 
 
+
+
 ## MeshLambertMaterial
-http://threejs.org/docs/#Reference/Materials/MeshLambertMaterial
+http://threejs.org/docs/#Reference/Materials/MeshLambertMaterial  
+陰影のあるポリゴンを描画
+
+```js
+var geometry = new THREE.BoxGeometry( 1, 1, 1 );
+var material = new THREE.MeshLambertMaterial( { color: 0x00ff00 } );
+var cube = new THREE.Mesh( geometry, material );
+scene.add( cube );
+```
+
+```js
+MeshLambertMaterial(parameters)
+```
+
+* color — Line color in hexadecimal. Default is 0xffffff.
+* map — Sets the texture map. Default is null 
+* specularMap — Set specular map. Default is null.
+* alphaMap — Set alpha map. Default is null.
+* envMap — Set env map. Default is null.
+* fog — Define whether the material color is affected by global fog settings. Default is false.
+* wireframe — Render geometry as wireframe. Default is false (i.e. render as smooth shaded).
+* wireframeLinewidth — Controls wireframe thickness. Default is 1.
+* wireframeLinecap — Define appearance of line ends. Default is 'round'.
+* wireframeLinejoin — Define appearance of line joints. Default is 'round'.
+* vertexColors — Define how the vertices gets colored. Default is THREE.NoColors.
+* skinning — Define whether the material uses skinning. Default is false.
+* morphTargets — Define whether the material uses morphTargets. Default is false.
+
+
+
+
 
 
 
 ## MeshNormalMaterial
-http://threejs.org/docs/#Reference/Materials/MeshNormalMaterial
+http://threejs.org/docs/#Reference/Materials/MeshNormalMaterial  
 カメラに対する法線方向によって表面の色が変化する法線材質
-
 
 
 ## マテリアルコンテンツ
 http://threejs.org/docs/#Reference/Constants/Materials
 
-* THREE.FrontSide    表面だけ描画
-* THREE.BackSide    裏面だけを描画
-* THREE.DoubleSide    両面を描画
+* THREE.FrontSide — 表面だけ描画
+* THREE.BackSide — 裏面だけを描画
+* THREE.DoubleSide — 両面を描画
