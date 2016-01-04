@@ -6,7 +6,7 @@ http://threejs.org/docs/#Manual/Introduction/Creating_a_scene
 ```html
 <html>
 <head>
-<title>My first Three.js app</title>
+<title>test</title>
 <style>
 body { margin: 0; }
 canvas { width: 100%; height: 100% }
@@ -41,8 +41,8 @@ canvas { width: 100%; height: 100% }
         requestAnimationFrame( render );
 
         // 回転
-        cube.rotation.x += 0.1;
-        cube.rotation.y += 0.1;
+        cube.rotation.x += 0.01;
+        cube.rotation.y += 0.01;
 
         // シーンをカメラで撮影して、レンダリング
         renderer.render(scene, camera);
