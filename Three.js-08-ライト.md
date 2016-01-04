@@ -6,6 +6,8 @@ var directionalLight = new THREE.DirectionalLight( 0xffffff, 0.5 );
 directionalLight.position.set( 0, 1, 0 );
 scene.add( directionalLight );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/08-1.html
+
 
 ## AmbientLight
 自然光のように全体的に光を当てる  
@@ -14,6 +16,8 @@ http://threejs.org/docs/#Reference/Lights/AmbientLight
 var light = new THREE.AmbientLight( 0x404040 ); // soft white light
 scene.add( light );
 ```
+http://yoshiweb.github.io/labs/labs/webgl/threejs/08-2.html
+
 
 ## SpotLight
 一部だけ光を当てる  
