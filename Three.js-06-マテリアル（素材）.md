@@ -69,7 +69,7 @@ MeshLambertMaterial(parameters)
 
 
 ## MeshPhongMaterial
-http://threejs.org/docs/#Reference/Materials/MeshPhongMaterial
+http://threejs.org/docs/#Reference/Materials/MeshPhongMaterial  
 陰影のあるポリゴンを描画
 
 
