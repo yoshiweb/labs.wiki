@@ -2,8 +2,8 @@
 
 Google Chrome では v47 からHTTPSじゃないとカメラに接続できないらしい  
 
-HTTP ー http://yoshiweb.github.io/labs/tips/20151203-getUserMedia/  
-HTTPS ー https://yoshiweb.github.io/labs/tips/20151203-getUserMedia/  
+HTTP ー http://yoshiweb.github.io/labs/tips/html/getUserMedia/01.html   
+HTTPS ー https://yoshiweb.github.io/labs/tips/html/getUserMedia/01.html    
 
 ```html
 <!DOCTYPE html>
@@ -22,7 +22,7 @@ HTTPS ー https://yoshiweb.github.io/labs/tips/20151203-getUserMedia/
 var video = document.getElementById('myVideo');
 
 //カメラ使えるかチェック
-var hasGetUserMedia = function() {
+function hasGetUserMedia() {
     return (navigator.getUserMedia || navigator.webkitGetUserMedia || navigator.mozGetUserMedia || navigator.msGetUserMedia);
 }
 
@@ -32,7 +32,7 @@ if ( hasGetUserMedia() ) {
     // 接続エラー
     var onFailSoHard = function(e) {
         console.log("ERROR", e);
-        alert("接続エラー");
+        alert("エラー：カメラの接続に失敗しました");
     };
 
     // カメラに接続
