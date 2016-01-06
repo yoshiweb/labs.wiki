@@ -2,8 +2,8 @@
 
 Google Chrome では v47 からHTTPSじゃないとカメラに接続できないらしい  
 
-HTTP ー http://yoshiweb.github.io/labs/tips/20151203-getUserMedia/
-HTTPS ー https://yoshiweb.github.io/labs/tips/20151203-getUserMedia/
+HTTP ー http://yoshiweb.github.io/labs/tips/20151203-getUserMedia/  
+HTTPS ー https://yoshiweb.github.io/labs/tips/20151203-getUserMedia/  
 
 ```html
 <!DOCTYPE html>
@@ -54,3 +54,5 @@ if ( hasGetUserMedia() ) {
 </body>
 </html>
 ```
+
+参考 ： https://groups.google.com/forum/#!topic/skywayjs/WWS0qh47A7I  
