@@ -16,8 +16,8 @@ var camera = new THREE.PerspectiveCamera( 45, width / height, 1, 1000 );
 camera.position.set(2, 3, 5); //カメラの位置
 camera.lookAt(new THREE.Vector3(0, 0, 0));// カメラを向ける方向
 ```
-http://yoshiweb.github.io/labs/labs/webgl/threejs/03-2.html
-http://yoshiweb.github.io/labs/labs/webgl/threejs/03-3.html
+https://yoshiweb.github.io/labs/html/threejs/basic/03-2.html
+https://yoshiweb.github.io/labs/html/threejs/basic/03-3.html
 
 
 ## OrthographicCamera
