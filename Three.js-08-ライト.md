@@ -6,7 +6,7 @@ var directionalLight = new THREE.DirectionalLight( 0xffffff, 0.5 );
 directionalLight.position.set( 0, 1, 0 );
 scene.add( directionalLight );
 ```
-http://yoshiweb.github.io/labs/labs/webgl/threejs/08-1.html
+https://yoshiweb.github.io/labs/html/threejs/basic/08-1.html
 
 
 ## AmbientLight
@@ -16,7 +16,7 @@ http://threejs.org/docs/#Reference/Lights/AmbientLight
 var light = new THREE.AmbientLight( 0x404040 ); // soft white light
 scene.add( light );
 ```
-http://yoshiweb.github.io/labs/labs/webgl/threejs/08-2.html
+https://yoshiweb.github.io/labs/html/threejs/basic/08-2.html
 
 
 ## SpotLight
@@ -39,7 +39,7 @@ spotLight.shadowCameraFov = 30;
 
 scene.add( spotLight );
 ```
-http://yoshiweb.github.io/labs/labs/webgl/threejs/08-3.html
+https://yoshiweb.github.io/labs/html/threejs/basic/08-3.html
 
 
 ## その他
