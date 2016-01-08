@@ -78,11 +78,11 @@ http://threejs.org/docs/#Reference/Materials/MeshPhongMaterial
 
 ## MeshNormalMaterial
 http://threejs.org/docs/#Reference/Materials/MeshNormalMaterial  
-カメラに対する法線方向によって表面の色が変化する法線材質
-
+カメラに対する法線方向によって表面の色が変化する法線材質  
+https://yoshiweb.github.io/labs/html/threejs/basic/06-4-1.html  
 
 ## マテリアルコンテンツ
-http://threejs.org/docs/#Reference/Constants/Materials
+http://threejs.org/docs/#Reference/Constants/Materials  
 
 * THREE.FrontSide — 表面だけ描画
 * THREE.BackSide — 裏面だけを描画
