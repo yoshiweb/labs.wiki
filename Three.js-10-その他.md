@@ -1,5 +1,5 @@
 ## AxisHelper
-http://threejs.org/docs/#Reference/Extras.Helpers/AxisHelper
+http://threejs.org/docs/#Reference/Extras.Helpers/AxisHelper  
 XYZ軸を表示する  
 
 ```js
