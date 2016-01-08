@@ -3,7 +3,7 @@
 http://threejs.org/docs/#Reference/Lights/DirectionalLight
 ```js
 var directionalLight = new THREE.DirectionalLight( 0xffffff, 0.5 );
-directionalLight.position.set( 0, 1, 0 );
+directionalLight.position.set( 0, 1, 1 );
 scene.add( directionalLight );
 ```
 https://yoshiweb.github.io/labs/html/threejs/basic/08-1.html
