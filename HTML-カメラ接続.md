@@ -2,8 +2,8 @@
 
 Google Chrome では v47 からHTTPSじゃないとカメラに接続できないらしい  
 
-HTTP ー http://yoshiweb.github.io/labs/html/getUserMedia/01.html   
-HTTPS ー https://yoshiweb.github.io/labs/html/getUserMedia/01.html    
+HTTP ー http://yoshiweb.github.io/labs/html/getUserMedia/  
+HTTPS ー https://yoshiweb.github.io/labs/html/getUserMedia/  
 
 ```html
 <!DOCTYPE html>
