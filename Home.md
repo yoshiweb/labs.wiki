@@ -2,4 +2,4 @@ Welcome to the labs wiki!
 
 ## 作成したWebページ
 
-http://yoshiweb.github.io/labs/
+https://yoshiweb.github.io/labs/
