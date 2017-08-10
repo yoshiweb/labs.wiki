@@ -1,3 +1,5 @@
+# Three.js 08 ライト
+
 ## DirectionalLight
 方向を決めて光を当てる  
 http://threejs.org/docs/#Reference/Lights/DirectionalLight
