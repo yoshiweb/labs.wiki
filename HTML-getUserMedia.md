@@ -1,4 +1,6 @@
-# getUserMedia
+# HTML カメラ接続
+
+## getUserMedia
 
 Google Chrome では v47 からHTTPSじゃないとカメラに接続できないらしい  
 
