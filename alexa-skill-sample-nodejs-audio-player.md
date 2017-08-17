@@ -5,18 +5,18 @@ https://github.com/alexa/skill-sample-nodejs-audio-player
 ## jsフォルダ
 LambdaへアップするNode.jsアプリ
 
-- `index.js`  
+- [index.js](https://github.com/alexa/skill-sample-nodejs-audio-player/blob/mainline/js/index.js)  
 Alexaのイベントを処理するメインモジュール  
 サンプルプロジェクトでは、別々のモジュールで定義されたスキルと登録ハンドラを設定
 
-- `constants.js`  
+- [constants.js](https://github.com/alexa/skill-sample-nodejs-audio-player/blob/mainline/js/constants.js)   
 DynamoDBのスキルのアプリケーションIDとテーブル名のようないくつかの定数が保持されています。  
 スキルは各ユーザーのプレイ内容の詳細を格納するために使用します。
 
-- `audioAssets.js`  
+- [audioAssets.js](https://github.com/alexa/skill-sample-nodejs-audio-player/blob/mainline/js/audioAssets.js)  
 スキルが再生するオーディオコンテンツのリストです。
 
-- `stateHandlers.js`  
+- [stateHandlers.js](https://github.com/alexa/skill-sample-nodejs-audio-player/blob/mainline/js/stateHandlers.js)  
 スキルが音声の意図と再生制御コマンドを処理する場所です。  
 スキルができるさまざまな状態の入力イベントごとにハンドラを登録し、  
 controllerいくつかの異なる入力イベントに対して同じアクションを実行するため、  
@@ -34,7 +34,7 @@ controllerいくつかの異なる入力イベントに対して同じアクシ�
 スキルの以前の使用から再生を再開することを確認するように求められたときに、  
 ユーザーからの応答を処理するために使用されます。  
 
-- `audioEventHandlers.js`  
+- [audioEventHandlers.js](https://github.com/alexa/skill-sample-nodejs-audio-player/blob/mainline/js/audioEventHandlers.js)  
 スキルがAudioPlayerイベントを処理する場所です。  
 これらのイベントは、`PLAY_MODE`状態でのみ予想され、コンテンツを通じたユーザーの進行状況を追跡するために使用されます。
 
@@ -51,7 +51,7 @@ controllerいくつかの異なる入力イベントに対して同じアクシ�
 
 Alexa Skillに登録
 
-- `IntentSchema.json`
-- `Utterances.txt`
+- [IntentSchema.json](https://github.com/alexa/skill-sample-nodejs-audio-player/blob/mainline/speechAssets/IntentSchema.json)
+- [Utterances.txt](https://github.com/alexa/skill-sample-nodejs-audio-player/blob/mainline/speechAssets/Utterances.txt)  
 
 
