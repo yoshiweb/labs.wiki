@@ -6,7 +6,7 @@ https://github.com/alexa/skill-sample-nodejs-audio-player
 LambdaへアップするNode.jsアプリ
 
 - `index.js`  
-Alexaのイベントを処理するメインモジュール
+Alexaのイベントを処理するメインモジュール  
 サンプルプロジェクトでは、別々のモジュールで定義されたスキルと登録ハンドラを設定
 
 - `constants.js`  
@@ -24,13 +24,13 @@ controllerいくつかの異なる入力イベントに対して同じアクシ�
 （例：ユーザーが停止するスキル、または停止ボタンが押された場合）。  
 サンプルプロジェクトでは、次の3つの状態を定義します。  
 
- - `START_MODE`  
+   + `START_MODE`  
 スキルが最初に意図なしに呼び出されたときなど、スキルのデフォルトの状態です。
 
- - `PLAY_MODE`  
+   + `PLAY_MODE`  
 オーディオがスキルによって現在再生されているときに使用されます。
 
- - `RESUME_DECISION_MODE`  
+   + `RESUME_DECISION_MODE`  
 スキルの以前の使用から再生を再開することを確認するように求められたときに、  
 ユーザーからの応答を処理するために使用されます。  
 
